@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_fa_session_user,analytics session user,model_site_analytics_session,group_analytics_user,1,0,0,0
+access_fa_daily_site_user,analytics daily_site user,model_site_analytics_daily_site,group_analytics_user,1,0,0,0
+access_fa_daily_member_user,analytics daily_member user,model_site_analytics_daily_member,group_analytics_user,1,0,0,0
+access_fa_daily_product_user,analytics daily_product user,model_site_analytics_daily_product,group_analytics_user,1,0,0,0
+access_fa_daily_search_user,analytics daily_search user,model_site_analytics_daily_search,group_analytics_user,1,0,0,0
+access_fa_fading_user,analytics fading user,model_site_analytics_fading,group_analytics_user,1,0,0,0
+access_fa_abandoned_user,analytics abandoned user,model_site_analytics_abandoned,group_analytics_user,1,0,0,0

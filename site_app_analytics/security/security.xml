@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_site_analytics" model="ir.module.category">
+        <field name="name">Site analytics</field>
+        <field name="sequence">60</field>
+    </record>
+    <!-- assign users from Settings > Users -->
+    <record id="group_analytics_user" model="res.groups">
+        <field name="name">User</field>
+        <field name="category_id" ref="module_category_site_analytics"/>
+    </record>
+    <record id="group_analytics_manager" model="res.groups">
+        <field name="name">Administrator</field>
+        <field name="category_id" ref="module_category_site_analytics"/>
+        <field name="implied_ids" eval="[(4, ref('group_analytics_user'))]"/>
+        <field name="users" eval="[(4, ref('base.user_admin'))]"/>
+    </record>
+</odoo>

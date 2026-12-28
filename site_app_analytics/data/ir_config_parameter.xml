@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- retention (months of raw events), disk cap (GB) and the heartbeat switch read by the website -->
+    <record id="param_raw_months" model="ir.config_parameter">
+        <field name="key">site_app_analytics.raw_months</field>
+        <field name="value">13</field>
+    </record>
+    <record id="param_max_raw_gb" model="ir.config_parameter">
+        <field name="key">site_app_analytics.max_raw_gb</field>
+        <field name="value">5</field>
+    </record>
+    <record id="param_heartbeat_paused" model="ir.config_parameter">
+        <field name="key">site_app_analytics.heartbeat_paused</field>
+        <field name="value">0</field>
+    </record>
+</odoo>

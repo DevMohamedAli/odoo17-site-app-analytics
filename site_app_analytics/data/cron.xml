@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- 00:30 UTC: sessions + daily summaries for the last 3 days, partitions, retention, disk cap -->
+    <record id="cron_analytics_nightly" model="ir.cron">
+        <field name="name">Site analytics: nightly summary</field>
+        <field name="model_id" ref="model_site_analytics_service"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_nightly()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="nextcall" eval="(DateTime.utcnow() + relativedelta(days=1)).strftime('%Y-%m-%d 00:30:00')"/>
+        <field name="numbercall">-1</field>
+        <field name="active">True</field>
+    </record>
+</odoo>

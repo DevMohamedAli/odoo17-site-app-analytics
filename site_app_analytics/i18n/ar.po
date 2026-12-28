@@ -1,0 +1,615 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* site_app_analytics
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 13:10+0000\n"
+"PO-Revision-Date: 2026-12-28 13:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_partner_form_web_activity
+msgid "<span class=\"o_stat_text\">On the site (30 days)</span>"
+msgstr "<span class=\"o_stat_text\">في الموقع (30 يومًا)</span>"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_abandoned
+#: model:ir.model,name:site_app_analytics.model_site_analytics_abandoned
+#: model:ir.ui.menu,name:site_app_analytics.menu_abandoned
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_abandoned_tree
+msgid "Abandoned carts"
+msgstr "سلات متروكة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__adds
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__adds
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__adds
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__adds
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__adds
+msgid "Added to cart"
+msgstr "إضافات إلى السلة"
+
+#. module: site_app_analytics
+#: model:res.groups,name:site_app_analytics.group_analytics_manager
+msgid "Administrator"
+msgstr "مدير"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__order_id
+msgid "Attributed order"
+msgstr "الطلب المنسوب"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__campaign_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__campaign_id
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+msgid "Campaign"
+msgstr "الحملة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__cmp_raw
+msgid "Campaign (raw)"
+msgstr "الحملة (خام)"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_utm_campaigns
+msgid "Campaigns"
+msgstr "الحملات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__cart_views
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__cart_views
+msgid "Cart views"
+msgstr "فتح السلة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__checkouts
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__checkouts
+msgid "Checkout started"
+msgstr "بدء الدفع"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__create_uid
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__create_uid
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__create_uid
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__create_date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__create_date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__create_date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_daily_member
+msgid "Daily member activity"
+msgstr "نشاط العضو اليومي"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_daily_product
+msgid "Daily product activity"
+msgstr "نشاط المنتج اليومي"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_daily_search
+msgid "Daily searches"
+msgstr "البحث اليومي"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_daily_site
+msgid "Daily site activity"
+msgstr "نشاط الموقع اليومي"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_daily_mixin
+msgid "Daily summary"
+msgstr "ملخص يومي"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_dashboards
+msgid "Dashboards"
+msgstr "لوحات المعلومات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_mixin__date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__date
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_product_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_session_search
+msgid "Day"
+msgstr "اليوم"
+
+#. module: site_app_analytics
+#: model:ir.model.fields.selection,name:site_app_analytics.selection__site_analytics_daily_site__dev__d
+#: model:ir.model.fields.selection,name:site_app_analytics.selection__site_analytics_session__dev__d
+msgid "Desktop"
+msgstr "حاسوب"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__dev
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__dev
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+msgid "Device"
+msgstr "الجهاز"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__display_name
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__display_name
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__display_name
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__display_name
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__display_name
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__display_name
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__drop_pct
+msgid "Drop %"
+msgstr "نسبة الانخفاض %"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__end_ts
+msgid "End"
+msgstr "النهاية"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_session_search
+msgid "Ended with an order"
+msgstr "انتهت بطلب"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_fading
+msgid "Falling activity"
+msgstr "نشاط منخفض"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__app
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__app
+msgid "From the app"
+msgstr "من التطبيق"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__landing
+msgid "Landing page"
+msgstr "صفحة الدخول"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_product_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_search_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+msgid "Last 90 days"
+msgstr "آخر 90 يومًا"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__write_uid
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__write_uid
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__write_uid
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__write_date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__write_date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__write_date
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_res_partner__site_last_visit
+#: model:ir.model.fields,field_description:site_app_analytics.field_res_users__site_last_visit
+msgid "Last site visit"
+msgstr "آخر زيارة للموقع"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__last_visit
+msgid "Last visit"
+msgstr "آخر زيارة"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_links
+msgid "Links and campaigns"
+msgstr "الروابط والحملات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__medium_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__medium_id
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+msgid "Medium"
+msgstr "الوسيط"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__med_raw
+msgid "Medium (raw)"
+msgstr "الوسيط (خام)"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__partner_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__partner_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__partner_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__partner_id
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_search
+msgid "Member"
+msgstr "العضو"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_daily_member
+#: model:ir.ui.menu,name:site_app_analytics.menu_member_activity
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_pivot
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_tree
+msgid "Member activity"
+msgstr "نشاط الأعضاء"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__members
+#: model:ir.ui.menu,name:site_app_analytics.menu_members
+msgid "Members"
+msgstr "الأعضاء"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_session_search
+msgid "Members (signed in)"
+msgstr "الأعضاء (مسجلو الدخول)"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_fading
+#: model:ir.model,name:site_app_analytics.model_site_analytics_fading
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_fading_tree
+msgid "Members with falling activity"
+msgstr "أعضاء انخفض نشاطهم"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_res_partner__site_minutes_30
+#: model:ir.model.fields,field_description:site_app_analytics.field_res_users__site_minutes_30
+msgid "Minutes on the site (30 days)"
+msgstr "دقائق في الموقع (30 يومًا)"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__minutes_now
+msgid "Minutes, last 30 days"
+msgstr "الدقائق في آخر 30 يومًا"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__minutes_prev
+msgid "Minutes, previous 30 days"
+msgstr "الدقائق في الثلاثين يومًا السابقة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields.selection,name:site_app_analytics.selection__site_analytics_daily_site__dev__m
+#: model:ir.model.fields.selection,name:site_app_analytics.selection__site_analytics_session__dev__m
+msgid "Mobile"
+msgstr "هاتف محمول"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__orders
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__orders
+msgid "Orders"
+msgstr "الطلبات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__orders_now
+msgid "Orders, last 30 days"
+msgstr "الطلبات في آخر 30 يومًا"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_fading__orders_prev
+msgid "Orders, previous 30 days"
+msgstr "الطلبات في الثلاثين يومًا السابقة"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_overview
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__page_views
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__page_views
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__page_views
+msgid "Page views"
+msgstr "مشاهدات الصفحات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__product_id
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_product_search
+msgid "Product"
+msgstr "المنتج"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__item_views
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__item_views
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__item_views
+msgid "Product views"
+msgstr "مشاهدات المنتجات"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_daily_product
+#: model:ir.ui.menu,name:site_app_analytics.menu_products
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_product_tree
+msgid "Products"
+msgstr "المنتجات"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_content
+msgid "Products and search"
+msgstr "المنتجات والبحث"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_product_pivot
+msgid "Products: viewed but not bought"
+msgstr "المنتجات: تُشاهَد ولا تُشترى"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_funnel
+#: model:ir.ui.menu,name:site_app_analytics.menu_funnel
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_funnel
+msgid "Purchase funnel"
+msgstr "مسار الشراء"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__sold_qty
+msgid "Quantity sold"
+msgstr "الكمية المباعة"
+
+#. module: site_app_analytics
+#: model:ir.actions.server,name:site_app_analytics.action_refresh_now
+#: model:ir.ui.menu,name:site_app_analytics.menu_refresh
+msgid "Refresh the figures now"
+msgstr "تحديث الأرقام الآن"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__removes
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__removes
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__removes
+msgid "Removed from cart"
+msgstr "حذف من السلة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__revenue
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__revenue
+msgid "Revenue"
+msgstr "المبيعات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__sold_amount
+msgid "Sales amount"
+msgstr "قيمة المبيعات"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_orders_by_source
+#: model:ir.ui.menu,name:site_app_analytics.menu_orders_source
+msgid "Sales by source"
+msgstr "المبيعات حسب المصدر"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__term
+msgid "Search term"
+msgstr "كلمة البحث"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_daily_search
+#: model:ir.ui.menu,name:site_app_analytics.menu_search
+msgid "Search terms"
+msgstr "كلمات البحث"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__searches
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__searches
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__searches
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_search_tree
+msgid "Searches"
+msgstr "عمليات البحث"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__sid
+msgid "Session"
+msgstr "الجلسة"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_link_tracker
+msgid "Short links and QR"
+msgstr "روابط مختصرة ورموز QR"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_daily_site
+#: model:ir.ui.menu,name:site_app_analytics.menu_site
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_graph
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_pivot
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_tree
+msgid "Site activity"
+msgstr "نشاط الموقع"
+
+#. module: site_app_analytics
+#. odoo-python
+#: code:addons/site_app_analytics/models/res_partner.py:0
+#, python-format
+msgid "Site activity of %s"
+msgstr "نشاط %s في الموقع"
+
+#. module: site_app_analytics
+#: model:ir.module.category,name:site_app_analytics.module_category_site_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_analytics_root
+msgid "Site analytics"
+msgstr "تحليلات الموقع"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_service
+msgid "Site analytics service"
+msgstr "خدمة تحليلات الموقع"
+
+#. module: site_app_analytics
+#: model:ir.actions.server,name:site_app_analytics.cron_analytics_nightly_ir_actions_server
+msgid "Site analytics: nightly summary"
+msgstr "تحليلات الموقع: الملخص الليلي"
+
+#. module: site_app_analytics
+#: model:ir.model,name:site_app_analytics.model_site_analytics_session
+msgid "Site visit (session)"
+msgstr "زيارة الموقع (جلسة)"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_res_partner__site_sessions_30
+#: model:ir.model.fields,field_description:site_app_analytics.field_res_users__site_sessions_30
+msgid "Site visits (30 days)"
+msgstr "زيارات الموقع (30 يومًا)"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__source_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__source_id
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__source_id
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_site_search
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_session_search
+msgid "Source"
+msgstr "المصدر"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__src_raw
+msgid "Source (raw)"
+msgstr "المصدر (خام)"
+
+#. module: site_app_analytics
+#: model:ir.ui.menu,name:site_app_analytics.menu_utm_sources
+msgid "Sources"
+msgstr "المصادر"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__start_ts
+msgid "Start"
+msgstr "البداية"
+
+#. module: site_app_analytics
+#: model:ir.model.fields.selection,name:site_app_analytics.selection__site_analytics_daily_site__dev__t
+#: model:ir.model.fields.selection,name:site_app_analytics.selection__site_analytics_session__dev__t
+msgid "Tablet"
+msgstr "جهاز لوحي"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_search_search
+msgid "Term"
+msgstr "الكلمة"
+
+#. module: site_app_analytics
+#: model:ir.model.constraint,message:site_app_analytics.constraint_site_analytics_session_sid_uniq
+msgid "This session already exists."
+msgstr "هذه الجلسة موجودة مسبقًا."
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__minutes
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__minutes
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__minutes
+msgid "Time (minutes)"
+msgstr "الوقت (دقيقة)"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__seconds
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__seconds
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__seconds
+msgid "Time (seconds)"
+msgstr "الوقت (ثانية)"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_graph
+msgid "Time on the site"
+msgstr "الوقت في الموقع"
+
+#. module: site_app_analytics
+#: model:res.groups,name:site_app_analytics.group_analytics_user
+msgid "User"
+msgstr "مستخدم"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_product__views
+msgid "Views"
+msgstr "المشاهدات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__session_id
+msgid "Visit"
+msgstr "الزيارة"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_abandoned__start_ts
+msgid "Visit time"
+msgstr "وقت الزيارة"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_member_search
+msgid "Visited the site"
+msgstr "زار الموقع"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_session__fid
+msgid "Visitor"
+msgstr "الزائر"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__visitors
+msgid "Visitors"
+msgstr "الزوار"
+
+#. module: site_app_analytics
+#: model:ir.actions.act_window,name:site_app_analytics.action_session
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__sessions
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__sessions
+#: model:ir.ui.menu,name:site_app_analytics.menu_sessions
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_session_tree
+msgid "Visits"
+msgstr "الزيارات"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_member__checkouts
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_site__checkouts
+msgid "Visits that reached checkout"
+msgstr "زيارات وصلت إلى الدفع"
+
+#. module: site_app_analytics
+#: model:ir.model.fields,field_description:site_app_analytics.field_site_analytics_daily_search__zero_results
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_daily_search_search
+msgid "Without results"
+msgstr "بدون نتائج"
+
+#. module: site_app_analytics
+#: model_terms:ir.ui.view,arch_db:site_app_analytics.view_partner_form_web_activity
+msgid "min"
+msgstr "د"

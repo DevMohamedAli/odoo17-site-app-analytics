@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_analytics_root" name="Site analytics" sequence="45" web_icon="site_app_analytics,static/description/icon.png"
+              groups="group_analytics_user"/>
+    <menuitem id="menu_overview" name="Overview" parent="menu_analytics_root" sequence="10"/>
+    <menuitem id="menu_site" name="Site activity" parent="menu_overview" action="action_daily_site" sequence="10"/>
+    <menuitem id="menu_funnel" name="Purchase funnel" parent="menu_overview" action="action_funnel" sequence="20"/>
+    <menuitem id="menu_orders_source" name="Sales by source" parent="menu_overview" action="action_orders_by_source" sequence="30"/>
+    <menuitem id="menu_dashboards" name="Dashboards" parent="menu_overview"
+              action="spreadsheet_dashboard.ir_actions_dashboard_action" sequence="40"/>
+
+    <menuitem id="menu_members" name="Members" parent="menu_analytics_root" sequence="20"/>
+    <menuitem id="menu_member_activity" name="Member activity" parent="menu_members" action="action_daily_member" sequence="10"/>
+    <menuitem id="menu_fading" name="Falling activity" parent="menu_members" action="action_fading" sequence="20"/>
+    <menuitem id="menu_abandoned" name="Abandoned carts" parent="menu_members" action="action_abandoned" sequence="30"/>
+    <menuitem id="menu_sessions" name="Visits" parent="menu_members" action="action_session" sequence="40"/>
+
+    <menuitem id="menu_content" name="Products and search" parent="menu_analytics_root" sequence="30"/>
+    <menuitem id="menu_products" name="Products" parent="menu_content" action="action_daily_product" sequence="10"/>
+    <menuitem id="menu_search" name="Search terms" parent="menu_content" action="action_daily_search" sequence="20"/>
+
+    <menuitem id="menu_links" name="Links and campaigns" parent="menu_analytics_root" sequence="40"/>
+    <menuitem id="menu_link_tracker" name="Short links and QR" parent="menu_links" action="link_tracker.link_tracker_action" sequence="10"/>
+    <menuitem id="menu_utm_campaigns" name="Campaigns" parent="menu_links" action="utm.utm_campaign_action" sequence="20"/>
+    <menuitem id="menu_utm_sources" name="Sources" parent="menu_links" action="utm.utm_source_action" sequence="30"/>
+
+    <menuitem id="menu_refresh" name="Refresh the figures now" parent="menu_analytics_root" action="action_refresh_now"
+              sequence="90" groups="group_analytics_manager"/>
+</odoo>

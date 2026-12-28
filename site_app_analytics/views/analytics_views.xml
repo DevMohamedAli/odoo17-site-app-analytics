@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ===================== site, by day / source / device ===================== -->
+    <record id="view_daily_site_pivot" model="ir.ui.view">
+        <field name="name">site.analytics.daily.site.pivot</field>
+        <field name="model">site.analytics.daily.site</field>
+        <field name="arch" type="xml">
+            <pivot string="Site activity" sample="1">
+                <field name="date" interval="week" type="row"/>
+                <field name="source_id" type="col"/>
+                <field name="sessions" type="measure"/>
+                <field name="minutes" type="measure"/>
+                <field name="orders" type="measure"/>
+                <field name="revenue" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="view_daily_site_graph" model="ir.ui.view">
+        <field name="name">site.analytics.daily.site.graph</field>
+        <field name="model">site.analytics.daily.site</field>
+        <field name="arch" type="xml">
+            <graph string="Site activity" type="line" sample="1">
+                <field name="date" interval="day"/>
+                <field name="minutes" type="measure"/>
+            </graph>
+        </field>
+    </record>
+    <record id="view_daily_site_tree" model="ir.ui.view">
+        <field name="name">site.analytics.daily.site.tree</field>
+        <field name="model">site.analytics.daily.site</field>
+        <field name="arch" type="xml">
+            <tree string="Site activity" create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="source_id"/>
+                <field name="medium_id" optional="show"/>
+                <field name="campaign_id" optional="hide"/>
+                <field name="dev"/>
+                <field name="app" optional="hide"/>
+                <field name="sessions" sum="1"/>
+                <field name="minutes" sum="1"/>
+                <field name="page_views" sum="1" optional="hide"/>
+                <field name="item_views" sum="1"/>
+                <field name="adds" sum="1"/>
+                <field name="checkouts" sum="1"/>
+                <field name="orders" sum="1"/>
+                <field name="revenue" sum="1"/>
+            </tree>
+        </field>
+    </record>
+    <record id="view_daily_site_search" model="ir.ui.view">
+        <field name="name">site.analytics.daily.site.search</field>
+        <field name="model">site.analytics.daily.site</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="source_id"/>
+                <field name="campaign_id"/>
+                <filter name="last_30" string="Last 30 days" domain="[('date', '&gt;=', (context_today() - relativedelta(days=30)).strftime('%Y-%m-%d'))]"/>
+                <filter name="last_90" string="Last 90 days" domain="[('date', '&gt;=', (context_today() - relativedelta(days=90)).strftime('%Y-%m-%d'))]"/>
+                <filter name="date" string="Day" date="date"/>
+                <separator/>
+                <filter name="g_source" string="Source" context="{'group_by': 'source_id'}"/>
+                <filter name="g_medium" string="Medium" context="{'group_by': 'medium_id'}"/>
+                <filter name="g_campaign" string="Campaign" context="{'group_by': 'campaign_id'}"/>
+                <filter name="g_dev" string="Device" context="{'group_by': 'dev'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_daily_site" model="ir.actions.act_window">
+        <field name="name">Site activity</field>
+        <field name="res_model">site.analytics.daily.site</field>
+        <field name="view_mode">graph,pivot,tree</field>
+        <field name="context">{'search_default_last_30': 1}</field>
+    </record>
+
+    <!-- funnel: the same rows, measures in funnel order -->
+    <record id="view_daily_site_funnel" model="ir.ui.view">
+        <field name="name">site.analytics.daily.site.funnel</field>
+        <field name="model">site.analytics.daily.site</field>
+        <field name="priority">30</field>
+        <field name="arch" type="xml">
+            <pivot string="Purchase funnel" disable_linking="1">
+                <field name="dev" type="row"/>
+                <field name="sessions" type="measure"/>
+                <field name="item_views" type="measure"/>
+                <field name="adds" type="measure"/>
+                <field name="checkouts" type="measure"/>
+                <field name="orders" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="action_funnel" model="ir.actions.act_window">
+        <field name="name">Purchase funnel</field>
+        <field name="res_model">site.analytics.daily.site</field>
+        <field name="view_mode">pivot</field>
+        <field name="view_id" ref="view_daily_site_funnel"/>
+        <field name="context">{'search_default_last_30': 1}</field>
+    </record>
+
+    <!-- ===================== members ===================== -->
+    <record id="view_daily_member_tree" model="ir.ui.view">
+        <field name="name">site.analytics.daily.member.tree</field>
+        <field name="model">site.analytics.daily.member</field>
+        <field name="arch" type="xml">
+            <tree string="Member activity" create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="partner_id"/>
+                <field name="sessions" sum="1"/>
+                <field name="minutes" sum="1"/>
+                <field name="item_views" sum="1"/>
+                <field name="adds" sum="1"/>
+                <field name="orders" sum="1"/>
+                <field name="revenue" sum="1"/>
+            </tree>
+        </field>
+    </record>
+    <record id="view_daily_member_graph" model="ir.ui.view">
+        <field name="name">site.analytics.daily.member.graph</field>
+        <field name="model">site.analytics.daily.member</field>
+        <field name="arch" type="xml">
+            <graph string="Time on the site" type="bar" sample="1">
+                <field name="date" interval="month"/>
+                <field name="minutes" type="measure"/>
+            </graph>
+        </field>
+    </record>
+    <record id="view_daily_member_pivot" model="ir.ui.view">
+        <field name="name">site.analytics.daily.member.pivot</field>
+        <field name="model">site.analytics.daily.member</field>
+        <field name="arch" type="xml">
+            <pivot string="Member activity">
+                <field name="partner_id" type="row"/>
+                <field name="date" interval="month" type="col"/>
+                <field name="minutes" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="view_daily_member_search" model="ir.ui.view">
+        <field name="name">site.analytics.daily.member.search</field>
+        <field name="model">site.analytics.daily.member</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="partner_id"/>
+                <filter name="last_30" string="Last 30 days" domain="[('date', '&gt;=', (context_today() - relativedelta(days=30)).strftime('%Y-%m-%d'))]"/>
+                <filter name="last_90" string="Last 90 days" domain="[('date', '&gt;=', (context_today() - relativedelta(days=90)).strftime('%Y-%m-%d'))]"/>
+                <separator/>
+                <filter name="visited" string="Visited the site" domain="[('sessions', '&gt;', 0)]"/>
+                <filter name="date" string="Day" date="date"/>
+                <separator/>
+                <filter name="g_partner" string="Member" context="{'group_by': 'partner_id'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_daily_member" model="ir.actions.act_window">
+        <field name="name">Member activity</field>
+        <field name="res_model">site.analytics.daily.member</field>
+        <field name="view_mode">pivot,graph,tree</field>
+        <field name="context">{'search_default_last_90': 1, 'search_default_visited': 1}</field>
+    </record>
+
+    <!-- ===================== products / search ===================== -->
+    <record id="view_daily_product_tree" model="ir.ui.view">
+        <field name="name">site.analytics.daily.product.tree</field>
+        <field name="model">site.analytics.daily.product</field>
+        <field name="arch" type="xml">
+            <tree string="Products" create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="product_id"/>
+                <field name="views" sum="1"/>
+                <field name="adds" sum="1"/>
+                <field name="removes" sum="1"/>
+                <field name="sold_qty" sum="1"/>
+                <field name="sold_amount" sum="1"/>
+            </tree>
+        </field>
+    </record>
+    <record id="view_daily_product_pivot" model="ir.ui.view">
+        <field name="name">site.analytics.daily.product.pivot</field>
+        <field name="model">site.analytics.daily.product</field>
+        <field name="arch" type="xml">
+            <pivot string="Products: viewed but not bought">
+                <field name="product_id" type="row"/>
+                <field name="views" type="measure"/>
+                <field name="adds" type="measure"/>
+                <field name="sold_qty" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="view_daily_product_search" model="ir.ui.view">
+        <field name="name">site.analytics.daily.product.search</field>
+        <field name="model">site.analytics.daily.product</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <filter name="last_30" string="Last 30 days" domain="[('date', '&gt;=', (context_today() - relativedelta(days=30)).strftime('%Y-%m-%d'))]"/>
+                <filter name="date" string="Day" date="date"/>
+                <filter name="g_product" string="Product" context="{'group_by': 'product_id'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_daily_product" model="ir.actions.act_window">
+        <field name="name">Products</field>
+        <field name="res_model">site.analytics.daily.product</field>
+        <field name="view_mode">pivot,tree</field>
+        <field name="context">{'search_default_last_30': 1}</field>
+    </record>
+
+    <record id="view_daily_search_tree" model="ir.ui.view">
+        <field name="name">site.analytics.daily.search.tree</field>
+        <field name="model">site.analytics.daily.search</field>
+        <field name="arch" type="xml">
+            <tree string="Searches" create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="term"/>
+                <field name="searches" sum="1"/>
+                <field name="zero_results" sum="1"/>
+            </tree>
+        </field>
+    </record>
+    <record id="view_daily_search_search" model="ir.ui.view">
+        <field name="name">site.analytics.daily.search.search</field>
+        <field name="model">site.analytics.daily.search</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="term"/>
+                <filter name="last_30" string="Last 30 days" domain="[('date', '&gt;=', (context_today() - relativedelta(days=30)).strftime('%Y-%m-%d'))]"/>
+                <filter name="no_result" string="Without results" domain="[('zero_results', '&gt;', 0)]"/>
+                <filter name="g_term" string="Term" context="{'group_by': 'term'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_daily_search" model="ir.actions.act_window">
+        <field name="name">Search terms</field>
+        <field name="res_model">site.analytics.daily.search</field>
+        <field name="view_mode">tree</field>
+        <field name="context">{'search_default_last_30': 1, 'search_default_g_term': 1}</field>
+    </record>
+
+    <!-- ===================== visits ===================== -->
+    <record id="view_session_tree" model="ir.ui.view">
+        <field name="name">site.analytics.session.tree</field>
+        <field name="model">site.analytics.session</field>
+        <field name="arch" type="xml">
+            <tree string="Visits" create="0" edit="0" delete="0">
+                <field name="start_ts"/>
+                <field name="partner_id"/>
+                <field name="source_id"/>
+                <field name="medium_id" optional="hide"/>
+                <field name="campaign_id" optional="hide"/>
+                <field name="dev"/>
+                <field name="landing" optional="show"/>
+                <field name="minutes" sum="1"/>
+                <field name="page_views" sum="1"/>
+                <field name="adds" sum="1"/>
+                <field name="checkouts" sum="1"/>
+                <field name="order_id"/>
+            </tree>
+        </field>
+    </record>
+    <record id="view_session_search" model="ir.ui.view">
+        <field name="name">site.analytics.session.search</field>
+        <field name="model">site.analytics.session</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="partner_id"/>
+                <field name="source_id"/>
+                <field name="campaign_id"/>
+                <filter name="members" string="Members (signed in)" domain="[('partner_id', '!=', False)]"/>
+                <filter name="ordered" string="Ended with an order" domain="[('order_id', '!=', False)]"/>
+                <filter name="date" string="Day" date="date"/>
+                <filter name="g_source" string="Source" context="{'group_by': 'source_id'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_session" model="ir.actions.act_window">
+        <field name="name">Visits</field>
+        <field name="res_model">site.analytics.session</field>
+        <field name="view_mode">tree</field>
+    </record>
+
+    <!-- ===================== lists for marketing ===================== -->
+    <record id="view_fading_tree" model="ir.ui.view">
+        <field name="name">site.analytics.fading.tree</field>
+        <field name="model">site.analytics.fading</field>
+        <field name="arch" type="xml">
+            <tree string="Members with falling activity" create="0" edit="0" delete="0">
+                <field name="partner_id"/>
+                <field name="minutes_prev"/>
+                <field name="minutes_now"/>
+                <field name="drop_pct"/>
+                <field name="last_visit"/>
+                <field name="orders_prev"/>
+                <field name="orders_now"/>
+            </tree>
+        </field>
+    </record>
+    <record id="action_fading" model="ir.actions.act_window">
+        <field name="name">Members with falling activity</field>
+        <field name="res_model">site.analytics.fading</field>
+        <field name="view_mode">tree</field>
+    </record>
+    <record id="view_abandoned_tree" model="ir.ui.view">
+        <field name="name">site.analytics.abandoned.tree</field>
+        <field name="model">site.analytics.abandoned</field>
+        <field name="arch" type="xml">
+            <tree string="Abandoned carts" create="0" edit="0" delete="0">
+                <field name="partner_id"/>
+                <field name="start_ts"/>
+                <field name="adds"/>
+                <field name="checkouts"/>
+                <field name="source_id"/>
+            </tree>
+        </field>
+    </record>
+    <record id="action_abandoned" model="ir.actions.act_window">
+        <field name="name">Abandoned carts</field>
+        <field name="res_model">site.analytics.abandoned</field>
+        <field name="view_mode">tree</field>
+    </record>
+
+    <!-- ===================== standard Odoo, reused ===================== -->
+    <!-- orders carry standard utm fields (filled by the rollup when empty): native sale.order pivot -->
+    <record id="action_orders_by_source" model="ir.actions.act_window">
+        <field name="name">Sales by source</field>
+        <field name="res_model">sale.order</field>
+        <field name="view_mode">pivot,graph,tree</field>
+        <field name="domain">[('state', 'in', ('sale', 'done'))]</field>
+        <field name="context">{'pivot_row_groupby': ['source_id'], 'pivot_column_groupby': ['date_order:month'], 'pivot_measures': ['amount_total', '__count'], 'graph_groupbys': ['source_id']}</field>
+    </record>
+
+    <record id="action_refresh_now" model="ir.actions.server">
+        <field name="name">Refresh the figures now</field>
+        <field name="model_id" ref="model_site_analytics_service"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_refresh_today()</field>
+        <field name="groups_id" eval="[(4, ref('group_analytics_manager'))]"/>
+    </record>
+</odoo>
